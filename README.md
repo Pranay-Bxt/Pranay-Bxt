@@ -51,8 +51,7 @@ I build software you can see and use: a 3D campus you can fly through, a calorie
 ### GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Pranay-Bxt&background=141416&border=26262A&stroke=26262A&ring=A855F7&fire=FB7185&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=A1A1AA&sideLabels=A1A1AA&dates=71717A&border_radius=16" width="49%" alt="Contribution streak" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pranay-Bxt&bg_color=141416&color=A1A1AA&title_color=F4F4F5&line=A855F7&point=FB7185&area=true&area_color=818CF8&hide_border=true&radius=16" width="100%" alt="Contribution activity graph" />
+  <img src="https://streak-stats.demolab.com/?user=Pranay-Bxt&background=141416&border=26262A&stroke=26262A&ring=A855F7&fire=FB7185&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=A1A1AA&sideLabels=A1A1AA&dates=71717A&border_radius=16" width="60%" alt="Contribution streak" />
 </p>
 
 <p align="center">
