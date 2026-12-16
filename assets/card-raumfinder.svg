@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="300" viewBox="0 0 580 300" role="img" aria-label="Raumfinder 3D: Dresden's campus as an explorable 3D city">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset="1" stop-color="#0e1733"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="2" y="2" width="576" height="296" rx="18" fill="url(#bg)" stroke="#5ef2ff" stroke-opacity=".25" stroke-width="1.5"/>
+  <rect x="2" y="2" width="576" height="296" rx="18" fill="none" stroke="#5ef2ff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="120 1624" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1744" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <text x="28" y="44" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#5ef2ff" letter-spacing="2">01 · 3D WEB</text>
+  <text x="28" y="80" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" fill="#e8ecff">Raumfinder 3D</text>
+  <text x="28" y="106" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b95c9">Dresden's campus as an explorable 3D city</text>
+  <g transform="translate(28 128)" opacity="0"><circle cx="4" cy="-5" r="3" fill="#5ef2ff"/><text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Search a building or room, get spotlit directions</text><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur=".5s" fill="freeze"/></g><g transform="translate(28 156)" opacity="0"><circle cx="4" cy="-5" r="3" fill="#5ef2ff"/><text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Live trams, day / evening / night lighting</text><animate attributeName="opacity" from="0" to="1" begin="0.55s" dur=".5s" fill="freeze"/></g><g transform="translate(28 184)" opacity="0"><circle cx="4" cy="-5" r="3" fill="#5ef2ff"/><text x="16" y="0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Mini-games: air race, car mode, basketball</text><animate attributeName="opacity" from="0" to="1" begin="0.8s" dur=".5s" fill="freeze"/></g>
+  <g transform="translate(28 236)"><rect width="75" height="28" rx="14" fill="#5ef2ff" fill-opacity=".12" stroke="#5ef2ff" stroke-opacity=".55"/><text x="38" y="19" text-anchor="middle" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#e8ecff">Three.js</text></g><g transform="translate(111 236)"><rect width="90" height="28" rx="14" fill="#5ef2ff" fill-opacity=".12" stroke="#5ef2ff" stroke-opacity=".55"/><text x="45" y="19" text-anchor="middle" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#e8ecff">JavaScript</text></g><g transform="translate(209 236)"><rect width="75" height="28" rx="14" fill="#5ef2ff" fill-opacity=".12" stroke="#5ef2ff" stroke-opacity=".55"/><text x="38" y="19" text-anchor="middle" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#e8ecff">OSM data</text></g><g transform="translate(292 236)"><rect width="46" height="28" rx="14" fill="#5ef2ff" fill-opacity=".12" stroke="#5ef2ff" stroke-opacity=".55"/><text x="23" y="19" text-anchor="middle" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#e8ecff">Node</text></g>
+  <g transform="translate(430 40)">
+  <g stroke="#5ef2ff" stroke-width="1.4" fill="none" filter="url(#glow)">
+    <path d="M60 150 L100 128 L140 150 L100 172 Z" fill="#5ef2ff" fill-opacity=".08"/>
+    <g>
+      <path d="M60 150 L60 70 L100 48 L140 70 L140 150 M100 172 L100 92 M60 70 L100 92 L140 70"/>
+      <animateTransform attributeName="transform" type="translate" values="0 6;0 0;0 6" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <path d="M10 176 L50 154 M30 184 L70 162" stroke="#ff4fd8" stroke-opacity=".8"/>
+  </g>
+  <g filter="url(#glow)">
+    <rect width="30" height="12" rx="3" fill="#ffc857" transform="skewY(-29)">
+      <animateMotion path="M-10 200 L120 128" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g fill="#ffc857">
+    <rect x="72" y="86" width="6" height="8"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></rect>
+    <rect x="118" y="96" width="6" height="8"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></rect>
+    <rect x="80" y="116" width="6" height="8"><animate attributeName="opacity" values="1;.3;1" dur="2.7s" repeatCount="indefinite"/></rect>
+  </g></g>
+</svg>

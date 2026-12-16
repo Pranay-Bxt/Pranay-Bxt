@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272" role="img" aria-label="Tech stack: TypeScript, JavaScript, Python, Three.js, Node.js, Ollama, Docker and more">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset="1" stop-color="#0e1733"/></linearGradient></defs>
+  <rect width="1200" height="272" rx="20" fill="url(#bg)"/>
+  <text x="36" y="58" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#5ef2ff" letter-spacing="2">LANGUAGES</text><g transform="translate(200 34)" opacity="0">
+      <rect width="116" height="36" rx="18" fill="#5ef2ff" fill-opacity=".1" stroke="#5ef2ff" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#5ef2ff"><animate attributeName="opacity" values="1;.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">TypeScript</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.15s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(328 34)" opacity="0">
+      <rect width="116" height="36" rx="18" fill="#5ef2ff" fill-opacity=".1" stroke="#5ef2ff" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#5ef2ff"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">JavaScript</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.22s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(456 34)" opacity="0">
+      <rect width="82" height="36" rx="18" fill="#5ef2ff" fill-opacity=".1" stroke="#5ef2ff" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#5ef2ff"><animate attributeName="opacity" values="1;.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Python</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.29s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(550 34)" opacity="0">
+      <rect width="116" height="36" rx="18" fill="#5ef2ff" fill-opacity=".1" stroke="#5ef2ff" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#5ef2ff"><animate attributeName="opacity" values="1;.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">HTML / CSS</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.36s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(678 34)" opacity="0">
+      <rect width="116" height="36" rx="18" fill="#5ef2ff" fill-opacity=".1" stroke="#5ef2ff" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#5ef2ff"><animate attributeName="opacity" values="1;.35;1" dur="3.6s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">PowerShell</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.43s" dur=".4s" fill="freeze"/>
+    </g><text x="36" y="116" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#ff4fd8" letter-spacing="2">WEB &amp; 3D</text><g transform="translate(200 92)" opacity="0">
+      <rect width="99" height="36" rx="18" fill="#ff4fd8" fill-opacity=".1" stroke="#ff4fd8" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#ff4fd8"><animate attributeName="opacity" values="1;.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Three.js</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.50s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(311 92)" opacity="0">
+      <rect width="73" height="36" rx="18" fill="#ff4fd8" fill-opacity=".1" stroke="#ff4fd8" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#ff4fd8"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">WebGL</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.57s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(396 92)" opacity="0">
+      <rect width="90" height="36" rx="18" fill="#ff4fd8" fill-opacity=".1" stroke="#ff4fd8" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#ff4fd8"><animate attributeName="opacity" values="1;.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Node.js</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.64s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(498 92)" opacity="0">
+      <rect width="64" height="36" rx="18" fill="#ff4fd8" fill-opacity=".1" stroke="#ff4fd8" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#ff4fd8"><animate attributeName="opacity" values="1;.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Vite</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.71s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(574 92)" opacity="0">
+      <rect width="56" height="36" rx="18" fill="#ff4fd8" fill-opacity=".1" stroke="#ff4fd8" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#ff4fd8"><animate attributeName="opacity" values="1;.35;1" dur="3.6s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">PWA</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.78s" dur=".4s" fill="freeze"/>
+    </g><text x="36" y="174" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4dff9a" letter-spacing="2">AI &amp; DATA</text><g transform="translate(200 150)" opacity="0">
+      <rect width="82" height="36" rx="18" fill="#4dff9a" fill-opacity=".1" stroke="#4dff9a" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#4dff9a"><animate attributeName="opacity" values="1;.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Ollama</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.85s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(294 150)" opacity="0">
+      <rect width="125" height="36" rx="18" fill="#4dff9a" fill-opacity=".1" stroke="#4dff9a" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#4dff9a"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Vision LLMs</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.92s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(430 150)" opacity="0">
+      <rect width="142" height="36" rx="18" fill="#4dff9a" fill-opacity=".1" stroke="#4dff9a" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#4dff9a"><animate attributeName="opacity" values="1;.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">BM25 / TF-IDF</text>
+      <animate attributeName="opacity" from="0" to="1" begin="0.99s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(584 150)" opacity="0">
+      <rect width="116" height="36" rx="18" fill="#4dff9a" fill-opacity=".1" stroke="#4dff9a" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#4dff9a"><animate attributeName="opacity" values="1;.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Embeddings</text>
+      <animate attributeName="opacity" from="0" to="1" begin="1.06s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(712 150)" opacity="0">
+      <rect width="73" height="36" rx="18" fill="#4dff9a" fill-opacity=".1" stroke="#4dff9a" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#4dff9a"><animate attributeName="opacity" values="1;.35;1" dur="3.6s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">PyQt6</text>
+      <animate attributeName="opacity" from="0" to="1" begin="1.13s" dur=".4s" fill="freeze"/>
+    </g><text x="36" y="232" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#ffc857" letter-spacing="2">TOOLING</text><g transform="translate(200 208)" opacity="0">
+      <rect width="82" height="36" rx="18" fill="#ffc857" fill-opacity=".1" stroke="#ffc857" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#ffc857"><animate attributeName="opacity" values="1;.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Docker</text>
+      <animate attributeName="opacity" from="0" to="1" begin="1.20s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(294 208)" opacity="0">
+      <rect width="107" height="36" rx="18" fill="#ffc857" fill-opacity=".1" stroke="#ffc857" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#ffc857"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Tailscale</text>
+      <animate attributeName="opacity" from="0" to="1" begin="1.27s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(413 208)" opacity="0">
+      <rect width="56" height="36" rx="18" fill="#ffc857" fill-opacity=".1" stroke="#ffc857" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#ffc857"><animate attributeName="opacity" values="1;.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Git</text>
+      <animate attributeName="opacity" from="0" to="1" begin="1.34s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(481 208)" opacity="0">
+      <rect width="159" height="36" rx="18" fill="#ffc857" fill-opacity=".1" stroke="#ffc857" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#ffc857"><animate attributeName="opacity" values="1;.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Vitest / pytest</text>
+      <animate attributeName="opacity" from="0" to="1" begin="1.41s" dur=".4s" fill="freeze"/>
+    </g><g transform="translate(652 208)" opacity="0">
+      <rect width="125" height="36" rx="18" fill="#ffc857" fill-opacity=".1" stroke="#ffc857" stroke-opacity=".6"/>
+      <circle cx="16" cy="18" r="4" fill="#ffc857"><animate attributeName="opacity" values="1;.35;1" dur="3.6s" repeatCount="indefinite"/></circle>
+      <text x="28" y="23" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8ecff">Claude Code</text>
+      <animate attributeName="opacity" from="0" to="1" begin="1.48s" dur=".4s" fill="freeze"/>
+    </g>
+</svg>
